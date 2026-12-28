@@ -16,6 +16,10 @@
 | **Verify** | [coursera.org/verify/professional-cert/E5ZQC1SBGOT9](https://coursera.org/verify/professional-cert/E5ZQC1SBGOT9) |
 | **File** | [View / Download PDF](./Omkar_Jelugadekar_Google_Data_Analytics_Certificate.pdf) |
 
+## Certificate Preview
+
+![Google Data Analytics Certificate](./preview.png)
+
 ## Completed Courses
 
 1. Foundations: Data, Data, Everywhere

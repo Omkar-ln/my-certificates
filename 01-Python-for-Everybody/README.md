@@ -16,6 +16,10 @@
 | **Verify** | [coursera.org/verify/specialization/RFK661BNA7MS](https://coursera.org/verify/specialization/RFK661BNA7MS) |
 | **File** | [View / Download PDF](./Omkar_Jelugadekar_Python_for_Everybody_Certificate.pdf) |
 
+## Certificate Preview
+
+![Python for Everybody Certificate](./preview.png)
+
 ## Completed Courses
 
 1. Programming for Everybody (Getting Started with Python)

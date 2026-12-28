@@ -16,6 +16,18 @@ Hi, I'm **Omkar Jelugadekar**. This repository organizes my completed certificat
 - **Portfolio:** [Add Portfolio URL]
 -->
 
+## Certificate Gallery
+
+Click any certificate image to view full course details, verification links, and the downloadable file.
+
+| Python for Everybody | Microsoft Business Analyst |
+| :---: | :---: |
+| [![Python for Everybody](./01-Python-for-Everybody/preview.png)](./01-Python-for-Everybody/README.md) | [![Microsoft Business Analyst](./02-Microsoft-Business-Analyst/preview.png)](./02-Microsoft-Business-Analyst/README.md) |
+| **Google Data Analytics** | **Data Science Internship** |
+| [![Google Data Analytics](./03-Google-Data-Analytics/preview.png)](./03-Google-Data-Analytics/README.md) | [![Prinston Data Science Internship](./04-Prinston-Data-Science-Internship/Omkar_Jelugadekar_Data_Science_Internship_Certificate.png)](./04-Prinston-Data-Science-Internship/README.md) |
+| **Deloitte Data Analytics Simulation** | **Oracle Databases Foundations** |
+| [![Deloitte Data Analytics Simulation](./05-Deloitte-Data-Analytics-Simulation/preview.png)](./05-Deloitte-Data-Analytics-Simulation/README.md) | [![Oracle Databases Foundations](./06-Oracle-Databases-Foundations/preview.png)](./06-Oracle-Databases-Foundations/README.md) |
+
 ## Credentials Overview
 
 | # | Credential | Issuer | Date | Verification | Files |

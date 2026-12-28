@@ -15,6 +15,10 @@
 | **Verify** | [coursera.org/verify/professional-cert/GKPR7XH9825D](https://coursera.org/verify/professional-cert/GKPR7XH9825D) |
 | **File** | [View / Download PDF](./Omkar_Jelugadekar_Microsoft_Business_Analyst_Certificate.pdf) |
 
+## Certificate Preview
+
+![Microsoft Business Analyst Certificate](./preview.png)
+
 ## Completed Courses
 
 1. Business Analysis Fundamentals

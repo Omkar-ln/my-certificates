@@ -15,6 +15,10 @@
 | **User Code** | `69744fa4b1ee4126d0a28af2` |
 | **File** | [View / Download PDF](./Omkar_Jelugadekar_Deloitte_Data_Analytics_Simulation.pdf) |
 
+## Certificate Preview
+
+![Deloitte Data Analytics Job Simulation Certificate](./preview.png)
+
 ## Practical Tasks Completed
 
 - Data analysis

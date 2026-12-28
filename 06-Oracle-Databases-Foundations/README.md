@@ -13,6 +13,10 @@
 | **Completion Date** | `[Add Completion Date]` |
 | **File** | [View / Download PDF](./Omkar_Jelugadekar_Oracle_Databases_Foundations_Certificate.pdf) |
 
+## Certificate Preview
+
+![Oracle Databases for Developers Foundations Certificate](./preview.png)
+
 ## Overview
 
 Completed Oracle Dev Gym's **Databases for Developers: Foundations** course taught by Chris Saxon, reinforcing core SQL and relational database fundamentals.
